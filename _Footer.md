@@ -1,2 +1,2 @@
 ## Footer~~
-[[_TOC_|levels = 3]]
+[[_TOC_]]
