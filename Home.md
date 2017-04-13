@@ -10,9 +10,9 @@ Hyeon과 Kang이 React Native Study를 위한 목적으로 만든 Github Project
 - Refactoring 진행 중
 
 ### Kang's 목표
-- [Todo List]  
+- **[Todo List]**
   - OOP를 적용한다.
   - Immutable helper를 사용해본다.
-- [Chatting] 다중 채팅 프로그램
+- **[Chatting] 다중 채팅 프로그램**
   - Express를 이용한 Server 구성 (이 부분은 아직 조사가 필요)
   - React-Native에 WebSocket을 이용한 Chat client 구성
