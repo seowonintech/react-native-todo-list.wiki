@@ -6,7 +6,7 @@ Hyeon과 Kang이 React Native Study를 위한 목적으로 만든 Github Project
 해당 위키는 정보공유를 목적으로 만듬
 
 ## Issues 작성 룰
-해당 이슈에대해 해결 방법을 찾았을 때 만약 참고되는 링크가 있으면 항상 그 링크와 같이 comment를 추가.
+해당 이슈에대해 해결 방법을 찾았을 때 만약 참고되는 링크가 있으면 항상 그 링크와 같이 comment를 추가. [[Git Commit Convention]]참고
 
 ### Kang's 진행상황
 - <del>Array를 이용한 Todolist 완성</del>
