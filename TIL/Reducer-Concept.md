@@ -1,13 +1,4 @@
-# Reudx 설계 순서
-
-## Action -> Reducer 순으로 설계하는 이유
-
-Action 기반으로 Reducer 만들어야 함.
-
-# reducer state type 선택
-
-Kang코드로 해야 될 듯.
-
+# Todo List를 처음 시작하면서 만난 장애물
 ## kang
 
 ```javascript

@@ -1,10 +1,11 @@
-# 2017.03.09
+# 에뮬 실행시 "can't resolve 에러
 1. When you meet "can't resolve 'redux' 1493?? error, the console window says run three commands blah blah. 'watchman watch-del-all' for instance.
 2. You could follow the direction first or last
 3. Make sure you install redux and react-redux package.
 ```
 $ npm i --save redux
 $ npm i --save react-redux
+$ npm install
 ```
 
 ## Feeling
