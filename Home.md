@@ -27,7 +27,7 @@ Hyeon과 Kang이 React Native Study를 위한 목적으로 만든 Github Project
 
 ### Heyon's 진행상황
 - <del>Redux TodoList 완성 (Tag v1.0)</del>
-- Firebase를 이용한 Todolist Modify남음.
+- <del>Firebase를 이용한 Todolist Modify남음.</del>
 
 ### Heyon's 목표
 - **[Todo List]**
